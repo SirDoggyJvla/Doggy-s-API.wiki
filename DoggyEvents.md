@@ -39,3 +39,8 @@ OnCreateSandboxOptions.addListener(getText("Sandbox_yourSandboxOptionPage"),your
 | --- | --- | --- |
 | panel | SandboxOptionPanel (table) | UI instance of the sandbox option panel. |
 
+**Example**
+
+With this event, you can for example modify the UI color, add new buttons or completely modify the UI to restructure it.
+![Image showing how the OnCreateSandboxOptions custom event can be utilized to customize the UI of Sandbox Options.](https://raw.githubusercontent.com/SirDoggyJvla/Doggy-s-API/refs/heads/master/Images/example_sandbox_options.jpg)
+
