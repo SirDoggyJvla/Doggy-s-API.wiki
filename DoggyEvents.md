@@ -37,7 +37,7 @@ OnCreateSandboxOptions.addListener(getText("Sandbox_yourSandboxOptionPage"),your
 
 | Name | Type | Notes |
 | --- | --- | --- |
-| panel | SandboxOptionsScreenPanel(table) | UI instance of the sandbox option panel. |
+| panel | SandboxOptionsScreenPanel | UI instance of the sandbox option panel. |
 
 **Example**
 
