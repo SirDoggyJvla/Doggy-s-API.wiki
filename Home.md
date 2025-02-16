@@ -1,1 +1,1 @@
-Welcome to the Doggy-s-API wiki!
+Welcome to the Doggy's API wiki!
