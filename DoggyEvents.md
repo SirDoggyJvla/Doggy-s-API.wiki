@@ -12,7 +12,7 @@ Some events have custom ways to hook, which is defined in their respective secti
 
 # Events
 ## LoadNewChunk
-LoadNewChunk: Fires when a chunk gets loaded in for the first time.
+`LoadNewChunk`: Fires when a chunk gets loaded in for the first time.
 
 **Parameters**
 
@@ -21,8 +21,7 @@ LoadNewChunk: Fires when a chunk gets loaded in for the first time.
 | chunk | IsoChunk | Chunk which gets loaded in for the first time. |
 
 ## OnCreateSandboxOptions
-
-OnCreateSandboxOptions: Fires whenever a sandbox option custom page gets created, usually whenever the game boots up. It allows you to hook onto the page to customize it visually, or modify it completely. 
+`OnCreateSandboxOptions`: Fires whenever a sandbox option custom page gets created, usually whenever the game boots up. It allows you to hook onto the page to customize it visually, or modify it completely. 
 
 It goes in pair with DoggyTools/CustomizeSandboxOptionPanel.
 
@@ -43,4 +42,23 @@ OnCreateSandboxOptions.addListener(getText("Sandbox_yourSandboxOptionPage"),your
 
 With this event, you can for example modify the UI color, add new buttons or completely modify the UI to restructure it.
 ![Image showing how the OnCreateSandboxOptions custom event can be utilized to customize the UI of Sandbox Options.](https://raw.githubusercontent.com/SirDoggyJvla/Doggy-s-API/refs/heads/master/Images/example_sandbox_options.jpg)
+
+## OnZombieVisual
+`OnZombieVisual`: Fires once a zombie gets its visuals set.
+
+**Parameters**
+
+| Name | Type | Notes |
+| --- | --- | --- |
+| zombie | IsoZombie | Zombie getting its visuals set. |
+
+## OnZombieRecycle
+`OnZombieRecycle`: Fires when a zombie gets unloaded, aka recycled. Recycled because when a zombie unloads, its instance is not delete but is added to a pool of available instance to use for newly loaded zombies.
+
+**Parameters**
+
+| Name | Type | Notes |
+| --- | --- | --- |
+| zombie | IsoZombie | Zombie getting recycled. |
+
 
